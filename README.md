@@ -1,2 +1,2 @@
 # delta
-This is a demo foe git and GitHub
+This is a demo foe git and GitHub;
